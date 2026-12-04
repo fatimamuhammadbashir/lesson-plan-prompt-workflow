@@ -59,6 +59,7 @@ makes no calls outside the local machine.
 **Lesson Studio:** https://fip-lesson-studio.vercel.app
 
 The deployment is a static Vite build plus one Vercel Python function. Vercel functions use ephemeral `/tmp` storage, so plans and review logs on the live site may reset when a function instance recycles. Use `python app.py serve` locally for persistent data.
+
 ## Quick start
 
 Requirements:
